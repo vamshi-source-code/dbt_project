@@ -1,0 +1,1 @@
+select category, nvl(sum(price),0) as total_price from products group by category
