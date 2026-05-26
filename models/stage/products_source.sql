@@ -1,0 +1,1 @@
+select * from {{source('vamshi_products','products')}} inner join {{source('vamshi_products','orders')}} using (productid)

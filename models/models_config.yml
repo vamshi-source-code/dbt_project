@@ -1,0 +1,12 @@
+models:
+  - name: "stage"
+    config:
+      materialized: "view"
+      # sources configurtaion
+sources:
+  - name: vamshi_products
+    database: DBT_DB
+    schema: DBT_SCHEMA
+    tables:
+      - name: 'products'
+      - name: 'orders'
